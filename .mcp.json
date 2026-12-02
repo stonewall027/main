@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "greynoise": {
+      "command": "npx",
+      "args": ["-y", "@greynoise/greynoise-mcp-server"],
+      "env": {
+        "GREYNOISE_API_KEY": "${GREYNOISE_API_KEY}"
+      }
+    }
+  }
+}
